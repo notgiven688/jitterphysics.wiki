@@ -4,15 +4,15 @@ to recover from a bad broadphase system by using simple code optimizations.
 
 Generally a physic engine has three collision levels, called:
 
- 1. Broadphase  
+ 1. **Broadphase**  
     Here you detect which collisions can actually happen and discard 
     collisions which can't.
- 2. Midphase  
+ 2. **Midphase**  
     Maybe you detected a collision between a sphere and some cloth object or 
     your level geometry. The work of the midphase is to detect collisions of 
     the level geometry or the cloth object which can actually happen. (Think 
     of the midphase as a "level2" broadphase)
- 3. Narrowphase  
+ 3. **Narrowphase**  
     Here you do the actual collision detection. In every physic engine (I'm 
     aware of) you get pairs of bodies which could collide. Then you perform 
     the narrowphase which checks if they actually do and then retrieve 
