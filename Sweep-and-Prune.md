@@ -42,8 +42,8 @@ thousand possible colliding pairs in the best case, performing the code
 above, the narrowphase has to make 0.25 million checks! (Using this brute 
 attack makes sense in small environments with only a few bodies or for 
 testing purposes – the Jitter implementation can be found in 
-"CollisionSystemBrute.cs".)  Naturally broadphase is a O(n^2) problem, what 
-can be do about this?
+"CollisionSystemBrute.cs".) _Naturally broadphase is a O(n^2) problem, what 
+can be do about this?_
 
 
 We need some accelerating datastructure. If you search the web for 
@@ -154,11 +154,11 @@ of potential overlapping pairs with overlapping count = 1, just to realize that
 only a few also overlap on the second axis and reach overlap count = 2, and 
 only a very few overlap the third axis getting count = 3. In the end, runtime 
 was O(nlogn) but memory usage was O(n^2) (killing my dictionary structures) – 
-let's mention that I'am not the first doing this fault. The solution of this 
+let's mention that I'am not the first doing this fault. _The solution of this 
 problem is simple: Don't store anything. If one axis reports an overlap, just 
 do the cheap full boundingbox check – If it is positive add the pair to the 
 fulloverlaps. If one axis reports two bodies seperating then remove the pair 
-from the fulloverlaps. (this is done in the code above). So, memory used for 
+from the fulloverlaps. (this is done in the code above)._ So, memory used for 
 SAP is again only O(n). (Implementation in Jitter can be found under 
 "CollisionSystemPersistentSAP.cs".)
 
