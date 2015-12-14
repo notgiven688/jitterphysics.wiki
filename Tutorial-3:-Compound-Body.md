@@ -3,7 +3,7 @@ You can use compound shapes to build new shapes out of the basic shapes. For
 example, a car chassis could be made of a compound shapes. This is a common 
 technique to save a lot of computation time.
 
-![Figure 3](https://github.com/mattleibow/jitterphysics/blob/wiki/images/figure-2.jpg)
+![Figure 3](https://github.com/mattleibow/jitterphysics/blob/wiki/images/figure-3.jpg)
 
 _Figure 3: Tutorial 3 - Two boxes form a compound compound body._
  
