@@ -30,4 +30,4 @@ constraints:
     pointConstraint.AddToDebugDrawList(lineList, pointList);
  
 The `lineList` and `pointList` variables contain a list of `JVectors`. 
-Every two points in lineList form a line.
+Every two points in line list form a line.
