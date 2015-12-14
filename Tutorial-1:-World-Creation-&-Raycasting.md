@@ -1,4 +1,4 @@
-## The world class
+## The World
 The first step in setting up the engine in your game is to create a new instance 
 of the `World` class:
  
@@ -102,7 +102,7 @@ the static classes `XenoCollide` and `GJKCollide`. You can use their `Detect`
 functions to check for collisions of shapes which are defined by their 
 `ISupportMap` implementation. This is for more advanced users.
 
-## Adding Bodies to the World
+## Adding Bodies
 So far we just have created our `World` class which is connected to the 
 `CollisionSystem` - our world is pretty empty and we want to add a single box to 
 it:
