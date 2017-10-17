@@ -32,7 +32,7 @@ between all bodies and reporting them back is interesting for you:
         collisionSystem.Detect(true);
     }
     
-    private void CollisionDetected(
+    private void OnCollisionDetected(
         RigidBody body1, RigidBody body2, 
         JVector point1, JVector point2, 
         JVector normal, 
