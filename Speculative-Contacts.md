@@ -39,7 +39,7 @@ Doh! What went wrong? The conservative advancement check we did initially
 against "C" was negative – and then "B" changed our direction. I often saw 
 the statement: "use conservative advancement and it will be fine" – no it 
 wont! So how can we use the speculative contacts (the technique seems to be 
-to genius to discard) ?
+too genius to discard) ?
 
 Find all objects within the swept-expanded bounding box of "A" (the huge 
 light blue box)  and instead of doing conservative advancement detect all 
@@ -53,8 +53,8 @@ neither "B" nor "C" is tunneled. Again: _Doing a closest point search is
 not a good approximation it's absolutely necessary!_
 
 We also introduced a new problem, called ghost collisions, because we may 
-detect a speculative contact which actually never happen. But it's hardly 
-to notice at high velocities and a bit of cheating is allowed. Remember: 
+detect a speculative contact which actually never happen. But it's hardly
+noticeable at high velocities and a bit of cheating is allowed. Remember: 
 You never can prevent tunneling in reasonable time, at some part you have 
 to cheat. This method here has the advantage that it is easy to implement 
 and very cheap in terms of CPU costs.
