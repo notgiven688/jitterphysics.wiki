@@ -200,11 +200,11 @@ To render all you have to create a OnBeginRender method that draw objects in the
 
         protected override void OnBeginRender(double elapsedTime)
         {
-            foreach (RigidBody body in world.RigidBodies) //for every rigid body in the world
+            foreach (RigidBody body in world.RigidBodies) //For every rigid body in the world
             {
-                BoxShape shape = body.Shape as BoxShape; //see every body as a BoxShape
-                dsDrawBox(body.Position, body.Orientation, shape.Size); //draw the box
+                BoxShape shape = body.Shape as BoxShape; //See every body as a BoxShape
+                dsDrawBox(body.Position, body.Orientation, shape.Size); //Draw the box
             }
 
-            world.Step(1.0f / 100.0f, true); //explained some lines before
+            world.Step(1.0f / 100.0f, true); //Explained some lines before
         }
