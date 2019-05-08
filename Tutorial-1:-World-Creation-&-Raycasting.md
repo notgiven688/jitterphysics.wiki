@@ -198,7 +198,7 @@ Building a MonoGame (4x4) world matrix to draw your object is easy:
 ## Rendering
 To render all you have to create a OnBeginRender method that draw objects in the world. It is called after the Run() method that start the process. In this case you can write:
 
-protected override void OnBeginRender(double elapsedTime)
+        protected override void OnBeginRender(double elapsedTime)
         {
             foreach (RigidBody body in world.RigidBodies) //for every rigid body in the world
             {
