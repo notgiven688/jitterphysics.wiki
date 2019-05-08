@@ -14,8 +14,7 @@ _Figure 3: Tutorial 3 - Two boxes form a compound compound body._
         new CompoundShape.TransformedShape[2];
     
     // Create a rotation matrix (90°)
-    Matrix matrix = Matrix.CreateRotationX(MathHelper.PiOver2);
-    JMatrix rotated = Conversion.ToJitterMatrix(matrix);
+    JMatrix rotated = JMatrix.CreateRotationX((float)(90* (Math.PI)) / 180);
     
     // the first "sub" shape. A rotatated boxShape.
     transformedShapes[0] = new CompoundShape.TransformedShape(
