@@ -194,3 +194,17 @@ Building a MonoGame (4x4) world matrix to draw your object is easy:
  
     Matrix matrix = Conversion.ToMatrix(body.Orientation);
     matrix.Translation = Conversion.ToVector(body.Position);
+
+## Rendering
+To render all you have to create a OnBeginRender method that draw objects in the world. It is called after the Run() method that start the process. In this case you can write:
+
+protected override void OnBeginRender(double elapsedTime)
+        {
+            foreach (RigidBody body in world.RigidBodies) //for every rigid body in the world
+            {
+                BoxShape shape = body.Shape as BoxShape; //see every body as a BoxShape
+                dsDrawBox(body.Position, body.Orientation, shape.Size); //draw the box
+            }
+
+            world.Step(1.0f / 100.0f, true); //explained some lines before
+        }
